@@ -1,6 +1,6 @@
-# Google Calendar AI Assistant
+# Calbook
 
-A conversational AI assistant built with **Python, LangChain, and the Google Calendar API** that enables users to interact with their Google Calendar through natural-language requests.
+Calbook is a conversational AI assistant built with **Python, LangChain, and the Google Calendar API** that enables users to interact with their Google Calendar through natural-language requests.
 
 The application connects LLM capabilities with external calendar tools to retrieve calendar events, check availability, and schedule meetings with a customer approval step.
 
